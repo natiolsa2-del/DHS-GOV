@@ -1,1 +1,7 @@
 
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote  https://github.com/natiolsa2-del/DHS-GOV.git
+git push -C:\Users\22nat\Desktop\DHSBOT
